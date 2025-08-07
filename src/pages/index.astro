@@ -1,0 +1,303 @@
+---
+import ProductItem from "../components/ProductItem.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout>
+</BaseLayout>
+
+
+<section class=" bg-black text-white py-2 ">
+	<div class="container text-center relative">
+		<p class="text-sm sm:text-base ">Sign up and get 20% off to your first order. <a href="#" class="underline">Sign Up Now</a></p>
+		<button type="button" class="absolute right-0 top-0 cursor-pointer hidden sm:block"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"><path d="M5.47 5.47a.75.75 0 0 1 1.06 0l12 12a.75.75 0 1 1-1.06 1.06l-12-12a.75.75 0 0 1 0-1.06"/><path d="M18.53 5.47a.75.75 0 0 1 0 1.06l-12 12a.75.75 0 0 1-1.06-1.06l12-12a.75.75 0 0 1 1.06 0"/></g></svg></button>
+	</div>
+</section>
+
+<nav class="flex py-4 md:py-6">
+	<div class="container flex gap-4 md:justify-between items-center px-4 md:px-10 ">
+		
+		<div class="drawers md:hidden">
+  		<input id="my-drawer" type="checkbox" class="drawer-toggle" />
+  			<div class="drawer-content">
+    			<!-- Page content here -->
+    			<label for="my-drawer" class="drawer-button"><svg class ="cursor-pointer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M4 18q-.425 0-.712-.288T3 17t.288-.712T4 16h16q.425 0 .713.288T21 17t-.288.713T20 18zm0-5q-.425 0-.712-.288T3 12t.288-.712T4 11h16q.425 0 .713.288T21 12t-.288.713T20 13zm0-5q-.425 0-.712-.288T3 7t.288-.712T4 6h16q.425 0 .713.288T21 7t-.288.713T20 8z"/></svg></label>
+  			</div>
+  			<div class="drawer-side h-full">
+    			<label for="my-drawer" aria-label="close sidebar" class="drawer-overlay"></label>
+    			<ul class="menu bg-black text-white min-h-full w-80 p-4">
+      				<!-- Sidebar content here -->
+      				<li><a href="#" onclick="location.reload();">Shop</a></li>
+					<li><a href="#top-sale">Top Sale</a></li>
+					<li><a href="#new-arrivals">New Arrivals</a></li>
+					<li><a href="#dress-style">Dress Style</a></li>
+    			</ul>
+  			</div>
+			</div>
+
+			<section class="text-4xl font-bold">
+			<h1>SHOP.CO</h1>
+			</section>
+
+			<section>
+				<ul class="hidden md:flex gap-2 xl:gap-8 whitespace-nowrap">
+					<li><a href="#">Shop</a></li>
+					<li><a href="#">On Sale</a></li>
+					<li><a href="#">New Arrivals</a></li>
+					<li><a href="#">Brands</a></li>
+				</ul>
+			</section>
+
+			<section class="hidden md:block md:flex-1">
+				<div class="pointer-events-none absolute pt-3 pl-3 text-black md:text-gray-400"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="m19.6 21l-6.3-6.3q-.75.6-1.725.95T9.5 16q-2.725 0-4.612-1.888T3 9.5t1.888-4.612T9.5 3t4.613 1.888T16 9.5q0 1.1-.35 2.075T14.7 13.3l6.3 6.3zM9.5 14q1.875 0 3.188-1.312T14 9.5t-1.312-3.187T9.5 5T6.313 6.313T5 9.5t1.313 3.188T9.5 14"/></svg></div>
+				<input type="search" placeholder="Search for products..." class="rounded-full border-0 md:bg-gray-100 w-full py-3 pl-10"> 
+			</section>
+
+			<section class="ml-auto">
+				<ul class="flex gap-3">
+					<li><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M1.566 4a.75.75 0 0 1 .75-.75h1.181a2.25 2.25 0 0 1 2.228 1.937l.061.435h13.965a2.25 2.25 0 0 1 2.063 3.148l-2.668 6.128a2.25 2.25 0 0 1-2.063 1.352H7.722a2.25 2.25 0 0 1-2.228-1.937L4.24 5.396a.75.75 0 0 0-.743-.646h-1.18a.75.75 0 0 1-.75-.75m4.431 3.122l.982 6.982a.75.75 0 0 0 .743.646h9.361a.75.75 0 0 0 .688-.45l2.667-6.13a.75.75 0 0 0-.687-1.048z" clip-rule="evenodd"/><path fill="currentColor" d="M6.034 19.5a1.75 1.75 0 1 1 3.5 0a1.75 1.75 0 0 1-3.5 0m10.286-1.75a1.75 1.75 0 1 0 0 3.5a1.75 1.75 0 0 0 0-3.5"/></svg></a></li>
+					<li class="mt-1"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path fill="currentColor" d="M16 7.992C16 3.58 12.416 0 8 0S0 3.58 0 7.992c0 2.43 1.104 4.62 2.832 6.09c.016.016.032.016.032.032c.144.112.288.224.448.336c.08.048.144.111.224.175A8 8 0 0 0 8.016 16a8 8 0 0 0 4.48-1.375c.08-.048.144-.111.224-.16c.144-.111.304-.223.448-.335c.016-.016.032-.016.032-.032c1.696-1.487 2.8-3.676 2.8-6.106m-8 7.001c-1.504 0-2.88-.48-4.016-1.279c.016-.128.048-.255.08-.383a4.2 4.2 0 0 1 .416-.991c.176-.304.384-.576.64-.816c.24-.24.528-.463.816-.639c.304-.176.624-.304.976-.4A4.2 4.2 0 0 1 8 10.342a4.18 4.18 0 0 1 2.928 1.166q.552.552.864 1.295q.168.432.24.911A7.03 7.03 0 0 1 8 14.993m-2.448-7.4a2.5 2.5 0 0 1-.208-1.024c0-.351.064-.703.208-1.023s.336-.607.576-.847s.528-.431.848-.575s.672-.208 1.024-.208c.368 0 .704.064 1.024.208s.608.336.848.575c.24.24.432.528.576.847c.144.32.208.672.208 1.023c0 .368-.064.704-.208 1.023a2.8 2.8 0 0 1-.576.848a2.8 2.8 0 0 1-.848.575a2.72 2.72 0 0 1-2.064 0a2.8 2.8 0 0 1-.848-.575a2.5 2.5 0 0 1-.56-.848zm7.424 5.306c0-.032-.016-.048-.016-.08a5.2 5.2 0 0 0-.688-1.406a4.9 4.9 0 0 0-1.088-1.135a5.2 5.2 0 0 0-1.04-.608a3 3 0 0 0 .464-.383a4.2 4.2 0 0 0 .624-.784a3.6 3.6 0 0 0 .528-1.934a3.7 3.7 0 0 0-.288-1.47a3.8 3.8 0 0 0-.816-1.199a3.9 3.9 0 0 0-1.2-.8a3.7 3.7 0 0 0-1.472-.287a3.7 3.7 0 0 0-1.472.288a3.6 3.6 0 0 0-1.2.815a3.8 3.8 0 0 0-.8 1.199a3.7 3.7 0 0 0-.288 1.47q0 .528.144 1.007c.096.336.224.64.4.927c.16.288.384.544.624.784q.216.216.48.383a5 5 0 0 0-1.04.624c-.416.32-.784.703-1.088 1.119a5 5 0 0 0-.688 1.406c-.016.032-.016.064-.016.08C1.776 11.636.992 9.91.992 7.992C.992 4.14 4.144.991 8 .991s7.008 3.149 7.008 7.001a6.96 6.96 0 0 1-2.032 4.907"/></svg></a></li>
+				</ul>
+			</section>
+
+	</div>
+</nav>
+
+<header class="bg-gray-100">
+	<div class="container">
+
+		<div class="flex flex-col md:flex-row md:gap-6 gap-0">
+			<section class="self-center py-10 px-5">
+				<h1 class="text-4xl md:text-5xl font-bold">FIND CLOTHES THAT MATCHES YOUR STYLE</h1>
+				<p class="text-gray-600 mt-4">Browse through our diverse range of meticulously crafted garments, designed to bring out your individuality ands cater to your sense of style.</p>
+				<a href="#" class="bg-black text-white rounded-full px-14 py-2 inline-block mt-6 w-full md:w-auto text-center">Shop Now</a>
+			<section class="mt-10">
+				<ul class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-4 mt-4">
+					<li class="stat-item">
+						<strong class="stat-item ">200+</strong>
+						<small>International Brands</small>
+					</li>
+					<li class="stat-item">
+						<strong class="">2,000+</strong>
+						<small>High-Quality Products</small>
+					</li>
+					<li class="stat-item col-span-2 md:col-span-1">
+						<strong>30,000+</strong>
+						<small>Happy Customers</small>
+					</li>
+				</ul>
+			</section>
+			</section>
+			<section class="self-end">
+				<img src="https://placehold.co/800x800/f3f4f6/000000" alt="">
+			</section>
+		</div>
+
+	</div>
+</header>
+
+<section class="bg-black p-4">
+	<ul class="flex flex-wrap gap-4 justify-center">
+		<li><img src="https://placehold.co/150x50/000/FFF" alt=""></li>
+		<li><img src="https://placehold.co/150x50/000/FFF" alt=""></li>
+		<li><img src="https://placehold.co/150x50/000/FFF" alt=""></li>
+		<li><img src="https://placehold.co/150x50/000/FFF" alt=""></li>
+		<li><img src="https://placehold.co/150x50/000/FFF" alt=""></li>
+	</ul>
+</section>
+
+<section class="mt-18 mb-16" id="new-arrivals">
+	<div class="container border-b-1 border-gray-200">
+		<div class="text-center text-4xl font-bold">
+			NEW ARRIVALS
+		</div>
+		<div class="grid grid-cols-2 md:grid-cols-4 gap-4 justify-center mt-12 px-5">
+			<ProductItem name="T-shirt with Tape Details" star="4.5" saleprice="120" img="https://placehold.co/200x200" />
+			<ProductItem name="Skinny Fit Jeans" star="3.5" saleprice="240" normalprice={{percentage: 20,price: 260}} img="https://placehold.co/200x200" />
+			<ProductItem name="Checkered Shirt" star="3.5" saleprice="180" img="https://placehold.co/200x200" />
+			<ProductItem name="Sleeve Striped T-shirt" star="4.5" saleprice="130" normalprice={{percentage: 30,price: 160}} img="https://placehold.co/200x200" />
+		</div>
+		<div class="text-center mt-4 mb-14">
+			<a href="#" class ="bg-white text-black border-1 border-gray-300 text-center rounded-full px-14 py-2 inline-block mt-6">View All</a>
+		</div>
+	</div>
+	<div class="container mt-14" id="top-sale">
+		<div class="text-center text-4xl font-bold">
+			TOP SELLING
+		</div>
+		<div class="grid grid-cols-2 md:grid-cols-4 gap-4 justify-center mt-12 px-5">
+			<ProductItem name="Vertical Striped Shirt" star="5.0" saleprice="212" normalprice={{percentage: 20,price: 232}} img="https://placehold.co/200x200" />
+			<ProductItem name="Courage Graphic T-shirt" star="4.0" saleprice="145" img="https://placehold.co/200x200" />
+			<ProductItem name="Loose Fit Bermuda Shorts" star="3.0" saleprice="80" img="https://placehold.co/200x200" />
+			<ProductItem name="Faded Skinny Jeans" star="4.5" saleprice="210" img="https://placehold.co/200x200" />
+		</div>
+		<div class="text-center my-4">
+			<a href="#" class ="bg-white text-black border-1 border-gray-300 text-center rounded-full px-14 py-2 inline-block mt-6">View All</a>
+		</div>
+	</div>
+</section>
+
+<section class="mb-10" id="dress-style">
+	<div class="container px-6">
+		<div class="bg-gray-100 rounded-2xl p-8">
+			<h1 class="text-4xl font-bold text-center mb-10">BROWSE BY DRESS STYLE</h1>
+			<ul class="grid grid-cols-1 md:grid-cols-8 gap-4">
+				<li class="col-span-1 md:col-span-3 style-box" style="background-image: url('https://placehold.co/400x400/FFF/000')">
+					<a href="#">Casual</a>
+				</li>
+				<li class="col-span-1 md:col-span-5 style-box" style="background-image: url('https://placehold.co/400x400/FFF/000')">
+					<a href="#">Formal</a>
+				</li>
+				<li class="col-span-1 md:col-span-5 style-box" style="background-image: url('https://placehold.co/400x400/FFF/000')">
+					<a href="#">Party</a>
+				</li>
+				<li class="col-span-1 md:col-span-3 style-box" style="background-image: url('https://placehold.co/400x400/FFF/000')">
+					<a href="#">Gym</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+</section>
+
+<section class="mt-16">
+	<div class="container px-6 md:px-0">
+	<h1 class="text-4xl font-bold mb-6">OUR HAPPY CUSTOMERS</h1>
+		<ul class="grid grid-cols-1 md:grid-cols-3 gap-3 justify-center">
+			<li class="review-box">
+				<span class="flex text-yellow-400">
+					{Array.from({length: 5}, () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="m5.825 21l1.625-7.025L2 9.25l7.2-.625L12 2l2.8 6.625l7.2.625l-5.45 4.725L18.175 21L12 17.275z"/></svg>)}
+				</span>
+				<h1 class="px-1">
+					<span class="font-bold">Sarah M.</span>
+					<svg class="text-green-600 inline-block" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 21a9 9 0 1 0 0-18a9 9 0 0 0 0 18m-.232-5.36l5-6l-1.536-1.28l-4.3 5.159l-2.225-2.226l-1.414 1.414l3 3l.774.774z" clip-rule="evenodd"/></svg>
+				</h1>
+				<p class="text-xs text-gray-400 px-1">"I'm blown away by the quality and style of the clothes I received from Shop.co. From casual wear to elegant dresses, every piece I've bought has exceeded my expectations."</p>
+			</li>
+			<li class="review-box">
+				<span class="flex text-yellow-400">
+					{Array.from({length: 5}, () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="m5.825 21l1.625-7.025L2 9.25l7.2-.625L12 2l2.8 6.625l7.2.625l-5.45 4.725L18.175 21L12 17.275z"/></svg>)}
+				</span>
+				<h1 class="px-1">
+					<span class="font-bold">Alex K.</span>
+					<svg class="text-green-600 inline-block" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 21a9 9 0 1 0 0-18a9 9 0 0 0 0 18m-.232-5.36l5-6l-1.536-1.28l-4.3 5.159l-2.225-2.226l-1.414 1.414l3 3l.774.774z" clip-rule="evenodd"/></svg>
+				</h1>
+				<p class="text-xs text-gray-400 px-1">"Finding clothes that align with my personal style used to be a challenge until I discovered Shop.co. The range of options they offer is truly remarkable, catering to a variety of tastes and occasions.”</p>
+			</li>
+			<li class="review-box ">
+				<span class="flex text-yellow-400">
+					{Array.from({length: 5}, () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="m5.825 21l1.625-7.025L2 9.25l7.2-.625L12 2l2.8 6.625l7.2.625l-5.45 4.725L18.175 21L12 17.275z"/></svg>)}
+				</span>
+				<h1 class="px-1">
+					<span class="font-bold">James L.</span>
+					<svg class="text-green-600 inline-block" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 21a9 9 0 1 0 0-18a9 9 0 0 0 0 18m-.232-5.36l5-6l-1.536-1.28l-4.3 5.159l-2.225-2.226l-1.414 1.414l3 3l.774.774z" clip-rule="evenodd"/></svg>
+				</h1>
+				<p class="text-xs text-gray-400 px-1">"As someone who's always on the lookout for unique fashion pieces, I'm thrilled to have stumbled upon Shop.co. The selection of clothes is not only diverse but also on-point with the latest trends.”</p>
+			</li>
+		</ul>
+	</div>
+</section>
+
+<section class="relative mt-46 md:mt-40 mx-6">
+	<div class="top-0 left-0 right-0 absolute container -translate-y-1/2 flex flex-col md:flex-row bg-black rounded-2xl p-10 justify-between items-center md:items-start">
+		<div class="flex w-auto self-center">
+			<h1 class="text-white text-3xl md:text-4xl font-bold w-auto">STAY UPTO DATE ABOUT OUR LASTEST OFFERS</h1>
+		</div>
+		<div class="max-w-full md:max-w-xs mt-6 md:mt-0 ">
+			<div class="absolute pt-3 pl-4 text-gray-400">
+				<svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36"><path fill="currentColor" d="M32 6H4a2 2 0 0 0-2 2v20a2 2 0 0 0 2 2h28a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2m-1.54 22H5.66l7-7.24l-1.44-1.39L4 26.84V9.52l12.43 12.37a2 2 0 0 0 2.82 0L32 9.21v17.5l-7.36-7.36l-1.41 1.41ZM5.31 8h25.07L17.84 20.47Z" class="clr-i-outline clr-i-outline-path-1"/><path fill="none" d="M0 0h36v36H0z"/></svg>
+			</div>
+			<input type="email" class="px-4 py-2 pl-12 rounded-full w-full"  placeholder="Enter your email address">
+			<button class="bg-white text-black px-4 py-2 mt-3 rounded-full w-full">Subscribe to Newsletter</button>
+		</div>
+	</div>
+</section>
+
+<footer class="bg-gray-100 p-4 md:p-15 pt-46 md:pt-26">
+		<div class="container">
+			<div class="flex md:flex-row flex-col gap-6 justify-center border-0 border-b-1 border-gray-200 pb-10">
+				<section class="flex flex-col self-center gap-4">
+					<h1 class="text-4xl font-bold">SHOP.CO</h1>
+					<p>We have clothes that suits your style and which you’re proud to wear. From women to men.</p>
+					<ul class="flex gap-4">
+						<li><a href=""><button class="cursor-pointer bg-white rounded-full p-2 border-1 border-gray-300">
+							<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14"><g fill="none"><g clip-path="url(#primeTwitter0)"><path fill="currentColor" d="M11.025.656h2.147L8.482 6.03L14 13.344H9.68L6.294 8.909l-3.87 4.435H.275l5.016-5.75L0 .657h4.43L7.486 4.71zm-.755 11.4h1.19L3.78 1.877H2.504z"/></g><defs><clipPath id="primeTwitter0"><path fill="#fff" d="M0 0h14v14H0z"/></clipPath></defs></g></svg>
+						</button></a></li>
+						<li><a href=""><button class="cursor-pointer bg-black rounded-full p-1.5 border-1 border-black">
+							<svg class="text-white w-4.5 h-4.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4z"/></svg>
+						</button></a></li>
+						<li><a href=""><button class="cursor-pointer bg-white rounded-full p-1.5 border-1 border-gray-300">
+							<svg class="w-4.5 h-4.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8A1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5a5 5 0 0 1-5 5a5 5 0 0 1-5-5a5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3a3 3 0 0 0 3 3a3 3 0 0 0 3-3a3 3 0 0 0-3-3"/></svg>
+			</svg>
+						</button></a></li>
+						<li><a href=""><button class="cursor-pointer bg-white rounded-full p-1.5 border-1 border-gray-300">
+							<svg class="w-4.5 h-4.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"/></svg>
+						</button></a></li>
+					</ul>
+				</section>
+				<section class="grid grid-cols-2 md:grid-cols-4 justify-center gap-10 md:gap-20">
+					<ul class="footer-box">
+						<h>Company</h>
+						<li><a href="">About</a></li>
+						<li><a href="">Features</a></li>
+						<li><a href="">Works</a></li>
+						<li><a href="">Career</a></li>
+					</ul>
+					<ul class="footer-box">
+						<h>Help</h>
+						<li><a href="">Customer Support</a></li>
+						<li><a href="">Delivery Details</a></li>
+						<li><a href="">Terms & Conditions</a></li>
+						<li><a href="">Privacy Policy</a></li>
+					</ul>
+					<ul class="footer-box">
+						<h>FAQ</h>
+						<li><a href="">Account</a></li>
+						<li><a href="">Manage Deliveries</a></li>
+						<li><a href="">Orders</a></li>
+						<li><a href="">Payments</a></li>
+					</ul>
+					<ul class="footer-box">
+						<h>RESOURCES</h>
+						<li><a href="">Free eBooks</a></li>
+						<li><a href="">Development Tutorial</a></li>
+						<li><a href="">How to - Blog</a></li>
+						<li><a href="">Youtube Playlist</a></li>
+					</ul>
+				</section>
+			</div>
+			<div class="flex md:flex-row flex-col justify-between mt-4 pb-10 gap-4 md:gap-0">
+				<section class="text-center md:text-left">
+					<h1>Shop.co © 2000-2025. All Rights Reserved</h1>
+				</section>
+				<section>
+					<ul class="flex gap-2 justify-center md:justify-start">
+						<li class="payment-box">
+							<span>
+								<svg class="text-blue-800" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M20.689 8.87L22 15.129h-1.502c-.06-.262-.107-.536-.167-.798s0-.131-.155-.131h-1.823a.143.143 0 0 0-.167.13c-.084.24-.167.478-.262.704c-.096.226-.084.107-.12.107h-1.608v-.143q1.192-2.825 2.383-5.661a.69.69 0 0 1 .62-.453c.524-.024 1.001-.012 1.49-.012m-1.12 1.753l-.847 2.277h1.335zM6.112 13.126v-.143c.477-1.323.965-2.646 1.43-3.969c0-.107.096-.155.215-.155h1.585v.155l-2.467 5.96a.203.203 0 0 1-.227.154H5.266c-.12 0-.167 0-.203-.155c-.44-1.716-.894-3.432-1.335-5.16a.35.35 0 0 0-.155-.215A7 7 0 0 0 2.12 8.99s-.084-.06-.12-.083a.3.3 0 0 1 .155 0h2.384a.715.715 0 0 1 .822.68l.68 3.491a.3.3 0 0 0 0 .084zm5.554 1.764l.239-1.395l.167.096a3 3 0 0 0 1.978.274a.62.62 0 0 0 .548-.465a.58.58 0 0 0-.357-.596c-.239-.155-.5-.274-.727-.429a4 4 0 0 1-.81-.596a1.645 1.645 0 0 1 0-2.11a2.63 2.63 0 0 1 1.346-.786a4.1 4.1 0 0 1 2.384.119h.06l-.227 1.287a7 7 0 0 0-.918-.214a6 6 0 0 0-.93 0a.6.6 0 0 0-.297.155a.36.36 0 0 0 0 .548q.214.197.464.346c.31.19.632.345.93.548a1.715 1.715 0 0 1 .048 2.896a3.13 3.13 0 0 1-1.645.644a4.6 4.6 0 0 1-2.253-.322m-2.646.238l1.025-6.257h1.633l-1.025 6.257z"/></svg>
+							</span>
+						</li>
+						<li class="payment-box">
+							<span>
+								<svg width="24px" height="24px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><circle cx="7" cy="12" r="7" fill="#EA001B"/><circle cx="17" cy="12" r="7" fill="#FFA200" fill-opacity=".8"/></g></svg>
+							</span>
+						</li>
+						<li class="payment-box">
+							<span>
+								<svg class="pt-1" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 256 302"><path fill="#27346a" d="M217.168 23.507C203.234 7.625 178.046.816 145.823.816h-93.52A13.39 13.39 0 0 0 39.076 12.11L.136 259.077c-.774 4.87 2.997 9.28 7.933 9.28h57.736l14.5-91.971l-.45 2.88c1.033-6.501 6.593-11.296 13.177-11.296h27.436c53.898 0 96.101-21.892 108.429-85.221c.366-1.873.683-3.696.957-5.477q-2.334-1.236 0 0c3.671-23.407-.025-39.34-12.686-53.765"/><path fill="#27346a" d="M102.397 68.84a11.7 11.7 0 0 1 5.053-1.14h73.318c8.682 0 16.78.565 24.18 1.756a102 102 0 0 1 6.177 1.182a90 90 0 0 1 8.59 2.347c3.638 1.215 7.026 2.63 10.14 4.287c3.67-23.416-.026-39.34-12.687-53.765C203.226 7.625 178.046.816 145.823.816H52.295C45.71.816 40.108 5.61 39.076 12.11L.136 259.068c-.774 4.878 2.997 9.282 7.925 9.282h57.744L95.888 77.58a11.72 11.72 0 0 1 6.509-8.74"/><path fill="#2790c3" d="M228.897 82.749c-12.328 63.32-54.53 85.221-108.429 85.221H93.024c-6.584 0-12.145 4.795-13.168 11.296L61.817 293.621c-.674 4.262 2.622 8.124 6.934 8.124h48.67a11.71 11.71 0 0 0 11.563-9.88l.474-2.48l9.173-58.136l.591-3.213a11.71 11.71 0 0 1 11.562-9.88h7.284c47.147 0 84.064-19.154 94.852-74.55c4.503-23.15 2.173-42.478-9.739-56.054c-3.613-4.112-8.1-7.508-13.327-10.28c-.283 1.79-.59 3.604-.957 5.477"/><path fill="#1f264f" d="M216.952 72.128a90 90 0 0 0-5.818-1.49a110 110 0 0 0-6.177-1.174c-7.408-1.199-15.5-1.765-24.19-1.765h-73.309a11.6 11.6 0 0 0-5.053 1.149a11.68 11.68 0 0 0-6.51 8.74l-15.582 98.798l-.45 2.88c1.025-6.501 6.585-11.296 13.17-11.296h27.444c53.898 0 96.1-21.892 108.428-85.221c.367-1.873.675-3.688.958-5.477q-4.682-2.47-10.14-4.279a83 83 0 0 0-2.77-.865"/></svg>
+							</span>
+						</li>
+						<li class="payment-box">
+							<span>
+								<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M7.123 11.196c.012 1.104 1.002 1.47 1.01 1.475c-.008.024-.159.525-.521 1.039c-.314.444-.64.888-1.153.896c-.506.008-.669-.29-1.243-.29c-.579 0-.758.282-1.235.298c-.497.016-.872-.48-1.19-.925c-.648-.904-1.14-2.559-.476-3.675c.33-.554.92-.905 1.56-.917c.485-.008.946.318 1.243.318s.856-.391 1.442-.334c.245.008.938.098 1.378.725c-.037.02-.823.465-.815 1.39m-.95-2.714c.265-.31.44-.738.392-1.166c-.38.017-.84.245-1.109.555c-.244.273-.456.709-.4 1.128c.425.033.857-.208 1.117-.517m3.812-.53c.194-.032.413-.06.648-.088q.353-.041.775-.04q.605.001 1.043.14c.292.097.531.23.721.412q.242.237.38.56q.136.325.136.748q0 .513-.186.898a1.8 1.8 0 0 1-.507.645a2.2 2.2 0 0 1-.767.39a3.5 3.5 0 0 1-.969.13a4 4 0 0 1-.796-.07v2.836H9.99v-6.56zm.474 3.311q.174.049.384.069q.212.018.453.02q.907.001 1.406-.415q.5-.412.499-1.212q0-.386-.132-.669a1.2 1.2 0 0 0-.37-.467a1.7 1.7 0 0 0-.574-.274a2.8 2.8 0 0 0-.738-.092q-.321 0-.557.024a5 5 0 0 0-.37.052zm6.997 2.126q.001.287.008.572q.012.286.062.552h-.445l-.07-.668h-.021a1.5 1.5 0 0 1-.231.273q-.147.145-.326.25a1.6 1.6 0 0 1-.424.181q-.235.068-.52.069q-.352 0-.618-.113a1.3 1.3 0 0 1-.437-.294a1.1 1.1 0 0 1-.256-.419a1.4 1.4 0 0 1-.087-.471q0-.838.722-1.289q.721-.453 2.173-.435v-.129q0-.185-.037-.426a1.3 1.3 0 0 0-.157-.46a1 1 0 0 0-.363-.362q-.241-.147-.655-.149a2.15 2.15 0 0 0-1.18.354l-.152-.346q.322-.216.664-.31q.34-.091.717-.093q.506 0 .82.17c.21.112.38.257.5.434q.178.266.247.596q.067.332.066.657zm-.474-1.405a7 7 0 0 0-.8.028q-.42.042-.771.173a1.5 1.5 0 0 0-.586.39q-.229.257-.23.682q0 .502.292.736q.29.237.656.238q.292-.001.523-.08q.23-.08.404-.214q.172-.134.289-.302a1.4 1.4 0 0 0 .177-.346a1.3 1.3 0 0 0 .05-.286zm1.397-2.199l1.229 3.073a13 13 0 0 1 .354 1.027h.021a20 20 0 0 1 .363-1.043l1.15-3.053h.503l-1.402 3.468q-.212.55-.4.998a10 10 0 0 1-.379.81a6 6 0 0 1-.388.636a2.6 2.6 0 0 1-.436.483q-.285.248-.52.359a3 3 0 0 1-.317.14l-.161-.382q.18-.078.404-.205q.223-.129.433-.335q.181-.175.4-.467q.215-.289.387-.705a.8.8 0 0 0 .062-.205a.6.6 0 0 0-.062-.205l-1.744-4.382h.503z"/></svg>
+							</span>
+						</li>
+						<li class="payment-box">
+							<span>
+								<svg class="px-0.5" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 512 204"><path fill="#5f6368" d="M362.927 55.057c14.075 0 24.952 3.839 33.27 11.517c8.317 7.677 12.155 17.914 12.155 30.71v61.42h-17.914V144.63h-.64c-7.677 11.517-18.554 17.275-31.35 17.275c-10.877 0-20.474-3.2-28.151-9.597c-7.038-6.398-11.517-15.355-11.517-24.952q0-15.356 11.517-24.953c7.677-6.398 18.554-8.957 31.35-8.957c11.516 0 20.474 1.92 27.511 6.398v-4.478c0-5.972-2.229-11.943-6.688-15.834l-.99-.801c-5.118-4.479-11.516-7.038-18.553-7.038q-16.315 0-24.953 13.436L321.34 74.89c10.236-13.436 23.672-19.834 41.587-19.834M272.715 11.55c11.48 0 22.39 3.995 31.113 11.445l1.517 1.35c8.957 7.678 13.435 19.195 13.435 31.351s-4.478 23.033-13.435 31.35s-19.834 12.796-32.63 12.796l-30.71-.64v59.502H222.81V11.55zm92.77 97.25q-11.516 0-19.193 5.758q-7.678 4.798-7.678 13.435c0 5.119 2.56 9.597 6.398 12.157c4.479 3.199 9.597 5.118 14.716 5.118c7.165 0 14.331-2.787 19.936-7.84l1.177-1.117c6.398-5.758 9.597-12.796 9.597-20.474c-5.758-4.478-14.076-7.038-24.952-7.038m-91.49-79.336h-31.99V80.65h31.99c7.037 0 14.075-2.559 18.554-7.677c10.236-9.597 10.236-25.592.64-35.19l-.64-.64c-5.119-5.118-11.517-8.317-18.555-7.677M512 58.256l-63.34 145.235h-19.194l23.672-50.544l-41.587-94.051h20.474l30.07 72.297h.64l29.431-72.297H512z"/><path fill="#4285f4" d="M165.868 86.407c0-5.758-.64-11.516-1.28-17.274H84.615v32.63h45.425c-1.919 10.236-7.677 19.833-16.634 25.592v21.113h27.511c15.995-14.715 24.952-36.469 24.952-62.06"/><path fill="#34a853" d="M84.614 168.942c23.032 0 42.226-7.678 56.302-20.474l-27.511-21.113c-7.678 5.118-17.275 8.317-28.791 8.317c-21.754 0-40.948-14.715-47.346-35.189H9.118v21.753c14.715 28.791 43.506 46.706 75.496 46.706"/><path fill="#fbbc04" d="M37.268 100.483c-3.838-10.237-3.838-21.753 0-32.63V46.1H9.118c-12.157 23.673-12.157 51.824 0 76.136z"/><path fill="#ea4335" d="M84.614 33.304c12.156 0 23.672 4.479 32.63 12.796l24.312-24.312C126.2 7.712 105.727-.605 85.253.034c-31.99 0-61.42 17.915-75.496 46.706l28.151 21.753c5.758-20.474 24.952-35.189 46.706-35.189"/></svg>
+							</span>
+						</li>
+					</ul>
+				</section>
+			</div>
+		</div>
+</footer>

@@ -1,0 +1,29 @@
+---
+const {img, name, star, saleprice, normalprice} = Astro.props;
+---
+
+<div>
+    <img class="w-full rounded-2xl mb-4" src={img} alt={name}>
+    <h1 class="font-bold text-sm whitespace-nowrap">{name}</h1>
+    <p class="flex  text-yellow-500 w-30">
+        {Array.from({length: Math.floor(star)}).map((_, i) => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="m5.825 21l1.625-7.025L2 9.25l7.2-.625L12 2l2.8 6.625l7.2.625l-5.45 4.725L18.175 21L12 17.275z"/></svg>)}{star % 1 === 0 ? '' : <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2L9.19 8.62L2 9.24l5.45 4.73L5.82 21L12 17.27z"/></svg>}
+        <span class="text-black ml-1">{star}/5</span>
+    </p>
+    
+    <div class="flex gap-2">
+        {
+            normalprice ? (
+                <>  
+                    <div class="flex gap-2">
+                        <p class="font-bold text-lg">${saleprice}</p>
+                        <p class="line-through font-bold text-lg text-gray-400">${normalprice.price}</p>
+                        <p class=" bg-red-300 text-red-500 rounded-full text-xs flex items-center justify-center px-3">-{normalprice.percentage}%</p>
+                    </div>
+                </>
+            )
+            : (
+                <p class="font-bold text-lg">${saleprice}</p>
+            )
+        }
+    </div>
+</div>

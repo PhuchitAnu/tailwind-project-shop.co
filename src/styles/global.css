@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@plugin "@tailwindcss/forms";
+@plugin "daisyui" {
+  themes: false;
+}
+
+@utility container {
+  margin-inline: auto;
+/*   padding-inline: 2rem; */
+}
+
+.stat-item {
+  @apply
+  flex
+  flex-col
+  gap-0.5
+  text-center
+  md:text-left
+}
+
+.stat-item strong {
+  @apply
+  font-bold
+  text-4xl
+}
+
+.stat-item small {
+  @apply
+  text-xs
+  whitespace-nowrap
+}
+.style-box {
+  @apply
+  bg-white
+  rounded-2xl
+  h-40
+  py-2
+  px-4
+  text-black
+  text-xl
+  font-bold
+  bg-contain
+  bg-no-repeat
+  bg-right
+}
+
+.review-box {
+  @apply
+  flex
+  flex-col
+  gap-1
+  border-1
+  border-gray-200
+  rounded-2xl
+  py-6
+  px-6
+  pb-10
+}
+
+.footer-box {
+  @apply
+  flex
+  flex-col
+  gap-4
+  whitespace-nowrap
+}
+
+.footer-box h {
+  @apply
+  text-xl
+  font-bold
+}
+
+.payment-box {
+  @apply
+  bg-white
+  rounded-md
+  px-1
+}

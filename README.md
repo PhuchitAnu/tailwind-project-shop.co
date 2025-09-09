@@ -4,6 +4,12 @@ This repository contains a **static e-commerce shop design** built with **Astro*
 
 ---
 
+## 📸 Preview
+
+https://tailwind-project-shop-co.pages.dev/
+
+---
+
 ## 🚀 Purpose & Scope
 
 - **Purpose**: Experiment with Tailwind CSS utilities and patterns.
